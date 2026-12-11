@@ -1,13 +1,11 @@
-<!-- Animated Header Wave -->
+<!-- Clean Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1D,50:006677,100:00E5FF&height=200§ion=header&text=Saksham%20Pandey&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20%26%20Cybersecurity%20%40%20IIT%20Patna&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=180§ion=header&text=Saksham%20Pandey&fontSize=50&fontColor=090E1D&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20%26%20Cybersecurity%20%40%20IIT%20Patna&descAlignY=58&descSize=16" width="100%" />
 </p>
 
-<!-- Dynamic Typing SVG -->
+<!-- Typing SVG (Simplified for reliable GitHub proxy loading) -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00E5FF¢er=true&vCenter=true&multiline=true&repeat=true&width=750&height=70&lines=Architecting+Scalable+Distributed+Web+Systems;Real-Time+Protocols+(WebRTC%2C+WebSockets)+%26+FastAPI;Integrated+BS-MS+in+AI+%26+Cybersecurity+%40+IIT+Patna" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF¢er=true&vCenter=true&width=700&lines=Architecting+Scalable+Distributed+Web+Systems;Real-Time+Protocols+(WebRTC%2C+WebSockets)+%26+FastAPI;Integrated+BS-MS+in+AI+%26+Cybersecurity+%40+IIT+Patna" alt="Typing SVG" />
 </p>
 
 <!-- Social & Portfolio Links -->
@@ -20,9 +18,6 @@
   </a>
   <a href="mailto:pandeysaksham180@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/sakshampandey380?tab=followers">
-    <img src="https://img.shields.io/github/followers/sakshampandey380?label=Follow&style=for-the-badge&color=00E5FF&labelColor=090E1D" alt="GitHub Followers" />
   </a>
 </p>
 
@@ -93,20 +88,15 @@
 ### 📊 GitHub Telemetry & Activity
 
 <p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=sakshampandey380&show_icons=true&theme=tokyonight&bg_color=090E1D&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=00E5FF&hide_border=false" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshampandey380&layout=compact&theme=tokyonight&bg_color=090E1D&title_color=00E5FF&text_color=FFFFFF&border_color=00E5FF&hide_border=false" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=sakshampandey380&show_icons=true&theme=tokyonight&bg_color=090E1D&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=00E5FF" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sakshampandey380&layout=compact&theme=tokyonight&bg_color=090E1D&title_color=00E5FF&text_color=FFFFFF&border_color=00E5FF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sakshampandey380&theme=tokyonight&background=090E1D&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&border=00E5FF" alt="GitHub Streak" />
-</p>
-
-<!-- Animated Contribution Snake (Requires GitHub Action - see guide below) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sakshampandey380/sakshampandey380/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://streak-stats.demolab.com?user=sakshampandey380&theme=tokyonight&background=090E1D&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&border=00E5FF" alt="GitHub Streak" />
 </p>
 
 <!-- Animated Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:006677,100:090E1D&height=100§ion=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=100§ion=footer" width="100%" />
 </p>
