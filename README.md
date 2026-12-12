@@ -1,11 +1,11 @@
-<!-- Clean Animated Header Banner -->
+<!-- Animated Header Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=180§ion=header&text=Saksham%20Pandey&fontSize=50&fontColor=090E1D&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20%26%20Cybersecurity%20%40%20IIT%20Patna&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=180&section=header&text=Saksham%20Pandey&fontSize=50&fontColor=090E1D&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20and%20Cybersecurity%20at%20IIT%20Patna&descAlignY=58&descSize=16" width="100%" />
 </p>
 
-<!-- Typing SVG (Simplified for reliable GitHub proxy loading) -->
+<!-- Dynamic Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF¢er=true&vCenter=true&width=700&lines=Architecting+Scalable+Distributed+Web+Systems;Real-Time+Protocols+(WebRTC%2C+WebSockets)+%26+FastAPI;Integrated+BS-MS+in+AI+%26+Cybersecurity+%40+IIT+Patna" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Architecting+Scalable+Distributed+Web+Systems;Real-Time+Protocols+(WebRTC%2C+WebSockets)+%26+FastAPI;Integrated+BS-MS+in+AI+%26+Cybersecurity+%40+IIT+Patna" alt="Typing SVG" />
 </p>
 
 <!-- Social & Portfolio Links -->
@@ -85,18 +85,16 @@
 
 <br/>
 
-### 📊 GitHub Telemetry & Activity
+### 📈 Engineering Impact & Benchmarks
 
 <p align="center">
-  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=sakshampandey380&show_icons=true&theme=tokyonight&bg_color=090E1D&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=00E5FF" />
-  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sakshampandey380&layout=compact&theme=tokyonight&bg_color=090E1D&title_color=00E5FF&text_color=FFFFFF&border_color=00E5FF" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sakshampandey380&theme=tokyonight&background=090E1D&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&border=00E5FF" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/Production_Uptime-99.8%25-00E5FF?style=for-the-badge&labelColor=090E1D" alt="Uptime" />
+  <img src="https://img.shields.io/badge/WebRTC_Latency-%3C150ms-00E5FF?style=for-the-badge&labelColor=090E1D" alt="Latency" />
+  <img src="https://img.shields.io/badge/SQL_Query_Boost-%2B76%25-00E5FF?style=for-the-badge&labelColor=090E1D" alt="SQL Boost" />
+  <img src="https://img.shields.io/badge/ATS_Match_Accuracy-94%25-00E5FF?style=for-the-badge&labelColor=090E1D" alt="ATS Accuracy" />
 </p>
 
 <!-- Animated Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=100§ion=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=100&section=footer" width="100%" />
 </p>
