@@ -1,11 +1,11 @@
 <!-- Animated Header Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=180&section=header&text=Saksham%20Pandey&fontSize=50&fontColor=090E1D&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20and%20Cybersecurity%20at%20IIT%20Patna&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=180§ion=header&text=Saksham%20Pandey&fontSize=50&fontColor=090E1D&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20and%20Cybersecurity%20at%20IIT%20Patna&descAlignY=58&descSize=16" width="100%" />
 </p>
 
 <!-- Dynamic Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Architecting+Scalable+Distributed+Web+Systems;Real-Time+Protocols+(WebRTC%2C+WebSockets)+%26+FastAPI;Integrated+BS-MS+in+AI+%26+Cybersecurity+%40+IIT+Patna" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF¢er=true&vCenter=true&width=700&lines=Architecting+Scalable+Distributed+Web+Systems;Real-Time+Protocols+(WebRTC%2C+WebSockets)+%26+FastAPI;Integrated+BS-MS+in+AI+%26+Cybersecurity+%40+IIT+Patna" alt="Typing SVG" />
 </p>
 
 <!-- Social & Portfolio Links -->
@@ -94,7 +94,18 @@
   <img src="https://img.shields.io/badge/ATS_Match_Accuracy-94%25-00E5FF?style=for-the-badge&labelColor=090E1D" alt="ATS Accuracy" />
 </p>
 
+<br/>
+
+<!-- Contribution Snake Animation -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakshampandey380/sakshampandey380/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakshampandey380/sakshampandey380/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/sakshampandey380/sakshampandey380/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 <!-- Animated Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=100§ion=footer" width="100%" />
 </p>
